@@ -1,1 +1,0 @@
-Background, PowerUps, Death, Attack,Take Damage, Enemy Attack, Enemy Death, Playing Walking, Idle, Portal Sound(Story mode if we have time).
