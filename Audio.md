@@ -1,0 +1,1 @@
+Background music, PowerUp, Player Idle, Walking(Soft Burning sound),Player Death, Enemy attack, Enemy death, Portal Sounds(If we have time for a "Story Mode")
